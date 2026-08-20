@@ -1,0 +1,14 @@
+{
+  "SimpleFolder": {
+    "Type": "Folder",
+    "ControlmServer": "M0988",
+
+    "HelloJob": {
+      "Type": "Job:Command",
+      "Command": "echo Hello from Control-M",
+      "RunAs": "CHANGE_ME_RUNAS",
+      "Host": "CHANGE_ME_HOST",
+      "Description": "My first job deployed from GitHub"
+    }
+  }
+}
