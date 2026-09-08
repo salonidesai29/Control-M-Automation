@@ -6,8 +6,8 @@
     "HelloJob": {
       "Type": "Job:Command",
       "Command": "echo Hello from Control-M",
-      "RunAs": "CHANGE_ME_RUNAS",
-      "Host": "CHANGE_ME_HOST",
+      "RunAs": "emuser",
+      "Host": "M0988",
       "Description": "My first job deployed from GitHub"
     }
   }
